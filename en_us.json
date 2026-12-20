@@ -1,0 +1,17 @@
+{
+  "entity.thestalker.stalker": "The Stalker",
+  "item.thestalker.stalker_spawn_egg": "The Stalker Spawn Egg",
+  "subtitles.thestalker.cancion": "A song plays",
+  "entity.thestalker.lurker": "Lurker",
+  "item.thestalker.lurker_spawn_egg": "Lurker Spawn Egg",
+  "entity.thestalker.visitor": "Visitor",
+  "item.thestalker.visitor_spawn_egg": "Visitor Spawn Egg",
+  "subtitles.thestalker.susurros": "Whispers",
+  "entity.thestalker.intruder": "Intruder",
+  "entity.thestalker.peeker": "Peeker",
+  "item.thestalker.peeker_spawn_egg": "Peeker Spawn Egg",
+  "subtitles.thestalker.reto": "A song plays",
+  "subtitles.thestalker.error": "System error",
+  "entity.thestalker.reacher": "Reacher",
+  "subtitles.thestalker.brazo": "A song plays"
+}

@@ -1,0 +1,17 @@
+{
+  "entity.thestalker.stalker": "The Stalker",
+  "item.thestalker.stalker_spawn_egg": "Huevo generador de The Stalker",
+  "subtitles.thestalker.cancion": "Suena una canción",
+  "entity.thestalker.lurker": "Lurker",
+  "item.thestalker.lurker_spawn_egg": "Huevo generador de Lurker",
+  "entity.thestalker.visitor": "Visitante",
+  "item.thestalker.visitor_spawn_egg": "Huevo generador de Visitante",
+  "subtitles.thestalker.susurros": "Susurros",
+  "entity.thestalker.intruder": "Intruso",
+  "entity.thestalker.peeker": "Asomado",
+  "item.thestalker.peeker_spawn_egg": "Huevo generador de Asomado",
+  "subtitles.thestalker.reto": "Suena una canción",
+  "subtitles.thestalker.error": "Error del sistema",
+  "entity.thestalker.reacher": "Brazo",
+  "subtitles.thestalker.brazo": "Suena una canción"
+}

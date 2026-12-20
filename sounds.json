@@ -1,0 +1,45 @@
+{
+  "cancion": {
+    "subtitle": "subtitles.thestalker.cancion",
+    "sounds": [
+      {
+        "name": "thestalker:cancion",
+        "stream": true
+      }
+    ]
+  },
+  "susurros": {
+    "subtitle": "subtitles.thestalker.susurros",
+    "sounds": [
+      {
+        "name": "thestalker:susurros"
+      }
+    ]
+  },
+  "reto": {
+    "subtitle": "subtitles.thestalker.reto",
+    "sounds": [
+      {
+        "name": "thestalker:reto",
+        "stream": true
+      }
+    ]
+  },
+  "error": {
+    "subtitle": "subtitles.thestalker.error",
+    "sounds": [
+      {
+        "name": "thestalker:error"
+      }
+    ]
+  },
+  "brazo": {
+    "subtitle": "subtitles.thestalker.brazo",
+    "sounds": [
+      {
+        "name": "thestalker:brazo",
+        "stream": true
+      }
+    ]
+  }
+}
